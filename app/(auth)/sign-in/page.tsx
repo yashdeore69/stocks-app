@@ -26,7 +26,13 @@ const SignIn = () => {
     const onSubmit = async (data: SignInFormData) => {
         try {
             const result = await signInWithEmail(data);
-            if(result.success) router.push('/');
+            if(result?.success) {
+                router.push('/');
+            } else {
+                toast.error('Sign in failed', {
+                    description: result?.error || 'Failed to sign in.'
+                });
+            }
         } catch (e) {
             console.error(e);
             toast.error('Sign in failed', {
@@ -59,7 +65,7 @@ const SignIn = () => {
                     validation={{ required: 'Password is required', minLength: 8 }}
                 />
 
-                <Button type="submit" disabled={isSubmitting} className="yellow-btn w-full mt-5">
+                <Button type="submit" disabled={isSubmitting} className="blue-btn w-full mt-5">
                     {isSubmitting ? 'Signing In' : 'Sign In'}
                 </Button>
 
