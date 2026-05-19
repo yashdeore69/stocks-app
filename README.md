@@ -20,7 +20,7 @@
 
   <h3 align="center">Stock Market App — Alerts, Charts, AI Insights</h3>
 
-
+</div>
 
 ## 📋 <a name="table">Table of Contents</a>
 
