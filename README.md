@@ -93,8 +93,8 @@ Make sure you have the following installed on your machine:
 **Cloning the Repository**
 
 ```bash
-git clone https://github.com/adrianhajdin/arth_stock-tracker-app.git
-cd arth_stock-tracker-app
+git clone https://github.com/yashdeore69/stocks-app.git
+cd stocks-app
 ```
 
 **Installation**
